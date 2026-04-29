@@ -1,0 +1,8 @@
+config\MongoConfig.class
+daos\IProductoDAO.class
+models\Categorias.class
+models\Proveedor.class
+config\MongoClientProvider.class
+daos\ProductoDAO.class
+models\Producto.class
+com\mycompany\productspojo\ProductsPojo.class
